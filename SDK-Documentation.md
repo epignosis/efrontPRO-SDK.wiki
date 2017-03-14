@@ -66,8 +66,6 @@ The second part of the guide demonstrates the use of the PHP SDK, providing info
 You can find the latest version of this guide [here](https://github.com/epignosis/efrontPRO-SDK).
 For comments and suggestions, visit [here](https://www.efrontlearning.com/contact).
 
-The efrontPro team.
-
 ## API Requirements
 
 API doesn’t have or require different technical requirements than eFrontPro. If your system meets the eFrontPro's requirements, then it also meets the requirements of the API.

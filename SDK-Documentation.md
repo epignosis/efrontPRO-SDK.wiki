@@ -32,7 +32,7 @@ in [RFC 2119](http://www.ietf.org/rfc/rfc2119.txt).
 
 [SDK Examples](##SDK Examples)
 
-##Quick Start
+## Quick Start
 
 In this quick start we provide you with some very basic information about how to access the API. More information and examples can be found in the following chapters.
 
@@ -53,7 +53,7 @@ request information about the system.
 
 > Note: To use JSONP, append to the endpoint `?callback=<myCallbackName>` without the quotation marks.
 
-##API Introduction
+## API Introduction
 
 eFrontPro provides a comprehensive REST JSON API that allows interaction with remote services. Authentication is based on an API key that is defined under your installation’s system settings. The functionality provided focuses on performing tasks meaningful for a remote service, such as user creation, course assignment, listing courses etc. In addition, one can use the API to provide basic SSO for users.
 
@@ -68,7 +68,7 @@ For comments and suggestions, visit [here](https://www.efrontlearning.com/contac
 
 The efrontPro team.
 
-##API Requirements
+## API Requirements
 
 API doesn’t have or require different technical requirements than eFrontPro. If your system meets the eFrontPro's requirements, then it also meets the requirements of the API.
 
@@ -79,7 +79,7 @@ At this point, you may w ant to properly configure your web server to achieve 2 
 2. Make sure that if the PHP interacts with your web server through the Fast-CGI protocol, usually there exists a problem with the HTTP authorization headers, so you have to pass the HTTP authorization headers to an environment v ariable.
 
 
-##API Call Reference
+## API Call Reference
 
 | Entity | HTTP| Call | Purpose        |
 |---|:---|:---|:---|
@@ -117,7 +117,7 @@ At this point, you may w ant to properly configure your web server to achieve 2 
 | User              | PUT  | /User/:Id/Deactivate                | Deactivates the specified user. |
 | System            | GET  | /System/Info                        | Returns information about the system. |
 
-##API Error Handling
+## API Error Handling
 
 The error state handling of the API is very easy. In each response a key **success** is always included. This key contains the value  <span style="color:green">true</span> in case of success or <span style="color: red;"> false </span> when something has gone wrong. That way you can easily check if the call to the API was succeed or failed.
 
@@ -134,7 +134,7 @@ When an error has been occurred you can find into the body of the response some 
 | 400 | General HTTP status code, if the action can’t be processed. |
 
 
-##API Authentication
+## API Authentication
 
 eFrontPro API doesn’t offer any call that it’s public, in other words that it isn’t require authentication. So you MUST authenticate your requests in order to use the API . But before this step, you have to enable its status and find out your personal private API key.
 
@@ -144,17 +144,17 @@ Once you have enabled the API, copy your personal private API key to use it late
 
 More information about how you MUST authenticate your requests (API calls) w ith your personal private key, you can read [here](##SDK Installation).
 
-##SDK Introduction
+## SDK Introduction
 
 With the eFrontPro SDK, you will be able to use its API easily and efficiently without advanced programming knowledge.
 
 Programming Language: **PHP** | Version: **2.0.0** | API Support: **1.0**
 
-##SDK Requirements
+## SDK Requirements
 
 If your system meets the eFrontPro requirements, then it also meets the requirements of the SDK.
 
-##SDK Installation
+## SDK Installation
 
 In this chapter, we will analyze how to install your SDK. You MUST follow the below steps in order to work with the SDK:
 
@@ -184,7 +184,7 @@ $eFrontProSDK->Config($apiVersion, $apiLocation, $apiKey);
 
 ```
 
-##SDK Examples
+## SDK Examples
 
 In the previous [section](##SDK Installation) you learn how you can install the SDK. Moreover on step 4, you initialize the SDK with its dependencies, the version and of course your API key and its location.
 

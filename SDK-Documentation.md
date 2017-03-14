@@ -12,25 +12,25 @@ in [RFC 2119](http://www.ietf.org/rfc/rfc2119.txt).
 
 ---
 
-[Quick Start](## Quick Start)
+[Quick Start](https://github.com/epignosis/efrontPRO-SDK/wiki/SDK-Documentation#quick-start)
 
-[API Introduction](##API Introduction)
+[API Introduction](https://github.com/epignosis/efrontPRO-SDK/wiki/SDK-Documentation#api-introduction)
 
-[API Requirements](##API Requirements)
+[API Requirements](https://github.com/epignosis/efrontPRO-SDK/wiki/SDK-Documentation#api-requirements)
 
-[API Call Reference](##API Call Reference)
+[API Call Reference](https://github.com/epignosis/efrontPRO-SDK/wiki/SDK-Documentation#api-call-reference)
 
-[API Error Handling](##API Error Handling)
+[API Error Handling](https://github.com/epignosis/efrontPRO-SDK/wiki/SDK-Documentation#api-error-handling)
 
-[API Authentication](##API Authentication)
+[API Authentication](https://github.com/epignosis/efrontPRO-SDK/wiki/SDK-Documentation#api-authentication)
 
-[SDK Introduction](##SDK Introduction)
+[SDK Introduction](https://github.com/epignosis/efrontPRO-SDK/wiki/SDK-Documentation#sdk-introduction)
 
-[SDK Requirements](##SDK Requirements)
+[SDK Requirements](https://github.com/epignosis/efrontPRO-SDK/wiki/SDK-Documentation#sdk-requirements)
 
-[SDK Installation](##SDK Installation)
+[SDK Installation](https://github.com/epignosis/efrontPRO-SDK/wiki/SDK-Documentation#sdk-installation)
 
-[SDK Examples](##SDK Examples)
+[SDK Examples](https://github.com/epignosis/efrontPRO-SDK/wiki/SDK-Documentation#sdk-examples)
 
 ## Quick Start
 
@@ -186,7 +186,7 @@ $eFrontProSDK->Config($apiVersion, $apiLocation, $apiKey);
 
 ## SDK Examples
 
-In the previous [section](##SDK Installation) you learn how you can install the SDK. Moreover on step 4, you initialize the SDK with its dependencies, the version and of course your API key and its location.
+In the previous [section](https://github.com/epignosis/efrontPRO-SDK/wiki/SDK-Documentation#sdk-installation) you learn how you can install the SDK. Moreover on step 4, you initialize the SDK with its dependencies, the version and of course your API key and its location.
 
 So far you did a lot, which means that your requests now will be automatically authenticated and you won’t have to worry about URL construction for each unique call of the API. That’s the responsibility of the SDK.
 

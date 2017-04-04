@@ -95,6 +95,8 @@ At this point, you may w ant to properly configure your web server to achieve 2 
 | Course + User     | POST | /CourseUserStatus/:CourseId,:UserId | Updates a user’s information in the specified course. |
 | Course + User     | PUT  | /Course/:Id/AddUser                 | Adds a user to the specified course. The Id in the URL, refers to the course. The Id of the user is defined as a PUT field, in the request.|
 | Course + User     | PUT  | /Course/:Id/RemoveUser              | Removes a user from the specified course. The Id in the URL, refers to the course. The Id of the user is defined as a PUT field, in the request. |
+| Course + User     | GET  | /Course/:Id/UserProgress/:UserId    | Returns the progress for a specific user in a specific course |
+| Course + User     | POST  | /CourseUserStatus/:CourseId, :UserId    | Sets the progress for a specific user in a specific course |
 | Currculum + User  | PUT  | /Curriculum/:Id/AddUser             | Adds a user to the specified curriculum. The Id in the URL, refers to the curriculum. The Id of the user is defined as a PUT field, in the request. |
 | Currculum + User  | PUT  | /Curriculum/:Id/RemoveUser          | Removes a user from the specified curriculum. The Id in the URL, refers to the curriculum. The Id of the user is defined as a PUT field, in the request. |
 | Group             | GET  | /Groups                             | Returns the entire group list. |
@@ -114,6 +116,17 @@ At this point, you may w ant to properly configure your web server to achieve 2 
 | User              | PUT  | /User/:Id/Activate                  | Activates the specified user. |
 | User              | PUT  | /User/:Id/Deactivate                | Deactivates the specified user. |
 | System            | GET  | /System/Info                        | Returns information about the system. |
+| Job               | POST | /Job                                | Creates a new job position in the system |
+| Job               | GET  | /Job/:Id                            | Gets information about a new job position in the system |
+| Jobs              | GET  | /Jobs                               | Gets information about all job positions in the system |
+| Job + User        | PUT  | /Job/:Id/AddUser                    | Assigns a user to a job position in the system |
+| Job + User        | PUT  | /Job/:Id/RemoveUser                 | Assigns a user to a job position in the system |
+| Training Session  | GET  | /training-sessions                  | Returns a list of all training sessions in the system |
+| Training Session  | GET  | /training-session/:Id               | Returns information about a specific training sessions |
+| Training Session  | GET  | /training-session/:Id/users         | Returns a list of users about a specific training sessions |
+| Training Session + Course  | GET  | /course/:Id/training-sessions        | Returns information about all training sessions for a specific course |
+
+
 
 ## API Error Handling
 

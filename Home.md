@@ -1,1 +1,1 @@
-Welcome to the efrontPRO-SDK wiki!
+> To be written by [@xarhsdev](https://github.com/xarhsdev).
